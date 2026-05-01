@@ -1,0 +1,17 @@
+{
+  "model": "SmolVLM-256M TGIF-trained (16-frame 4x4 grid, human captions)",
+  "base_model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "training_data": "TGIF 80K train split (human captions)",
+  "num_test_samples": 11166,
+  "grid": "16 frames, 4x4, 224px per frame (908x908)",
+  "evaluation": "vs all human references (COCO standard), filtered broken GIFs",
+  "metrics": {
+    "BLEU-1": 0.5967,
+    "BLEU-2": 0.4257,
+    "BLEU-3": 0.2972,
+    "BLEU-4": 0.2033,
+    "ROUGE-L": 0.4583,
+    "CIDEr": 0.5689,
+    "METEOR": 0.2266
+  }
+}
